@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+*.db
+*.db-*
+*.sqlite*
+*.pem
+*.key
+*.p12
+.runtime/
+coverage/
+.DS_Store

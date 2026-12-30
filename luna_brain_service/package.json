@@ -1,0 +1,45 @@
+{
+  "name": "luna-brain-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent pluggable Brain Service for MCP-capable AI computers.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/server.test.js dist/agentrun/store.test.js dist/agentrun/context-compiler.test.js dist/agentrun/coordinator.test.js dist/agentrun/harness-neutral.test.js dist/agentrun/launcher.test.js dist/chat/store.test.js dist/chat/manager.test.js dist/connections/crypto.test.js dist/connections/store.test.js dist/connections/manager.test.js dist/connections/http.test.js dist/events/store.test.js dist/events/manager.test.js dist/memory/store.test.js dist/memory/provider.test.js dist/memory/manager.test.js dist/objectives/store.test.js dist/objectives/service.test.js dist/objectives/manager.test.js dist/objectives/plugin.test.js dist/harness/dsh/spike.test.js dist/harness/dsh/runtime.test.js dist/harness/dsh/provider-adapter.test.js dist/mcp/computer-client.test.js dist/provider/openai-compatible.test.js",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "dependencies": {
+    "@deepseek-ai/cordis": "4.0.2",
+    "@deepseek-ai/dsh-commands": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-command-compact": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-compaction": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-compaction-basic": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-compaction-tool-result-pruner": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-agent": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-agent-loop": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-code-runtime": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-invariants": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-llm": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-scope": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-session": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-session-persistence": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-session-persistence-jsonl": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-session-projection": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-settings": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-system-prompt": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-token-meter": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-tools": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-util-values": "0.1.2-rc.1",
+    "@deepseek-ai/dsh-user-approval": "0.1.2-rc.1",
+    "@modelcontextprotocol/sdk": "1.30.0"
+  }
+}
